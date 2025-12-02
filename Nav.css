@@ -1,0 +1,46 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.d1{
+    width: 100%;
+    height: 600vh;
+    
+}
+nav{
+    position: fixed;
+    width: 100%;
+}
+
+li{
+   padding: 10px;
+   width: 100px;
+   }
+.nav-cont{
+    display: flex;
+    list-style: none;
+    background-color:red;
+}
+ul{
+    background-color: red;
+}
+li:hover{
+    background-color: rgba(10, 10, 10, 0.24);
+    text-decoration-color: brown;
+}
+a{
+    font-size: 20px;
+    text-decoration: none;
+    color: white;
+}
+.trigger{
+    list-style: none;
+    position: absolute;
+    top: 42px;
+    left: 200px;
+    display: none;   
+}
+.drop-items:hover .trigger{
+    display: inline-block;
+}
